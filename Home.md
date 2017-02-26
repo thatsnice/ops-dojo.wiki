@@ -1,6 +1,10 @@
 # What is this?
 
-If you don't know...
+_Nobody knows..._
+
+# Current
+
+[[Best Practices]]
 
 # Next
 
