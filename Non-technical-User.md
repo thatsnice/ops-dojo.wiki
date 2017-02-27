@@ -20,4 +20,4 @@ This guide is for users of computing devices (desktop, laptop, tablet, "phone", 
   - Your email
   - Your bank, if possible (not all of them support it)
   - "Social media"
- - 2FA options include [[Yubikey][yubico.com]] and [[Google Authenticator][https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en]]
+ - 2FA options include [[yubico.com][Yubikey]] and [[https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en][Google Authenticator]]
